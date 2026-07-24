@@ -1,0 +1,23 @@
+{
+  "name": "nova-salla-theme",
+  "version": "1.0.0",
+  "description": "Nova - ثيم فاخر لمنصة سلة (Twilight)",
+  "scripts": {
+    "start": "salla theme serve",
+    "watch": "webpack --mode development --watch",
+    "build": "webpack --mode production"
+  },
+  "devDependencies": {
+    "@salla.sa/twilight": "latest",
+    "@salla.sa/twilight-components": "latest",
+    "alpinejs": "^3.13.0",
+    "autoprefixer": "^10.4.16",
+    "css-loader": "^6.8.1",
+    "mini-css-extract-plugin": "^2.7.6",
+    "postcss": "^8.4.31",
+    "postcss-loader": "^7.3.3",
+    "tailwindcss": "^3.4.0",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^5.1.4"
+  }
+}

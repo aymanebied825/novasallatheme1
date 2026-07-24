@@ -1,0 +1,197 @@
+{
+  "name": "Nova",
+  "version": "1.0.0",
+  "author": "el Rehab Group",
+  "email": "support@elrehab.dev",
+  "support_url": "https://gitlab.com/el-rehab-group/novasallatheme",
+  "features": [
+    "mega-menu",
+    "filters",
+    "quick-buy",
+    "wishlist",
+    "comparison",
+    "dark-mode",
+    "infinite-scroll"
+  ],
+  "settings": [
+    {
+      "type": "color",
+      "id": "primary_color",
+      "label": "اللون الرئيسي",
+      "value": "#C9A86A"
+    },
+    {
+      "type": "select",
+      "id": "font_family",
+      "label": "الخط",
+      "value": "cairo",
+      "options": [
+        { "label": "Cairo", "value": "cairo" },
+        { "label": "IBM Plex Arabic", "value": "ibm-plex-arabic" },
+        { "label": "Alexandria", "value": "alexandria" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "border_radius",
+      "label": "استدارة الحواف",
+      "value": "20",
+      "options": [
+        { "label": "18px", "value": "18" },
+        { "label": "20px", "value": "20" },
+        { "label": "24px", "value": "24" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "header_style",
+      "label": "شكل الهيدر",
+      "value": "sticky-blur",
+      "options": [
+        { "label": "ثابت مع Blur", "value": "sticky-blur" },
+        { "label": "عادي", "value": "static" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "products_columns",
+      "label": "عدد أعمدة المنتجات",
+      "value": "4",
+      "options": [
+        { "label": "3 أعمدة", "value": "3" },
+        { "label": "4 أعمدة", "value": "4" }
+      ]
+    },
+    {
+      "type": "boolean",
+      "id": "enable_dark_mode",
+      "label": "تفعيل الوضع الليلي",
+      "value": false
+    },
+    {
+      "type": "boolean",
+      "id": "show_topbar",
+      "label": "إظهار الشريط العلوي",
+      "value": true
+    },
+    {
+      "type": "string",
+      "id": "topbar_message",
+      "label": "رسالة الشريط العلوي",
+      "value": "توصيل مجاني للطلبات فوق 200 ريال 🚚"
+    }
+  ],
+  "components": [
+    {
+      "name": "main-slider",
+      "title": "السلايدر الرئيسي (Hero)",
+      "path": "home.main-slider",
+      "fields": [
+        {
+          "type": "collection",
+          "id": "slides",
+          "label": "الشرائح",
+          "fields": [
+            { "type": "image", "id": "image", "label": "الصورة" },
+            { "type": "string", "id": "title", "label": "العنوان" },
+            { "type": "string", "id": "subtitle", "label": "العنوان الفرعي" },
+            { "type": "string", "id": "cta_text", "label": "نص الزر" },
+            { "type": "url", "id": "cta_url", "label": "رابط الزر" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "features-bar",
+      "title": "بطاقات المزايا",
+      "path": "home.features-bar"
+    },
+    {
+      "name": "categories",
+      "title": "التصنيفات",
+      "path": "home.categories",
+      "fields": [
+        { "type": "string", "id": "title", "label": "عنوان القسم", "value": "تسوق حسب القسم" },
+        { "type": "categories", "id": "items", "label": "التصنيفات" }
+      ]
+    },
+    {
+      "name": "products-slider",
+      "title": "سلايدر منتجات",
+      "path": "home.products-slider",
+      "fields": [
+        { "type": "string", "id": "title", "label": "العنوان", "value": "الأكثر مبيعاً" },
+        { "type": "products", "id": "products", "label": "المنتجات" },
+        { "type": "boolean", "id": "show_countdown", "label": "عداد تنازلي (عروض اليوم)", "value": false },
+        { "type": "date", "id": "countdown_end", "label": "نهاية العرض" }
+      ]
+    },
+    {
+      "name": "banner",
+      "title": "بانر دعائي",
+      "path": "home.banner",
+      "fields": [
+        { "type": "image", "id": "image", "label": "الصورة" },
+        { "type": "string", "id": "title", "label": "العنوان" },
+        { "type": "string", "id": "cta_text", "label": "نص الزر" },
+        { "type": "url", "id": "cta_url", "label": "الرابط" }
+      ]
+    },
+    {
+      "name": "brands",
+      "title": "العلامات التجارية",
+      "path": "home.brands"
+    },
+    {
+      "name": "video",
+      "title": "فيديو دعائي",
+      "path": "home.video",
+      "fields": [
+        { "type": "string", "id": "title", "label": "العنوان" },
+        { "type": "image", "id": "poster", "label": "صورة الغلاف" },
+        { "type": "url", "id": "video_url", "label": "رابط الفيديو (YouTube Embed)" }
+      ]
+    },
+    {
+      "name": "why-us",
+      "title": "لماذا نحن",
+      "path": "home.why-us",
+      "fields": [
+        { "type": "string", "id": "title", "label": "العنوان", "value": "لماذا تختارنا؟" },
+        {
+          "type": "collection",
+          "id": "items",
+          "label": "المزايا",
+          "fields": [
+            { "type": "string", "id": "icon", "label": "أيقونة (sicon-*)" },
+            { "type": "string", "id": "title", "label": "العنوان" },
+            { "type": "string", "id": "text", "label": "الوصف" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "testimonials",
+      "title": "آراء العملاء",
+      "path": "home.testimonials",
+      "fields": [
+        {
+          "type": "collection",
+          "id": "items",
+          "label": "الآراء",
+          "fields": [
+            { "type": "string", "id": "name", "label": "الاسم" },
+            { "type": "string", "id": "text", "label": "الرأي" },
+            { "type": "number", "id": "rating", "label": "التقييم (1-5)" },
+            { "type": "image", "id": "avatar", "label": "الصورة" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "newsletter",
+      "title": "النشرة البريدية",
+      "path": "home.newsletter"
+    }
+  ]
+}
